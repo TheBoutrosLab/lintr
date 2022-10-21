@@ -1,6 +1,7 @@
 linters: linters_with_defaults(
    line_length_linter(120),
    brace_linter = NULL,
+   indentation_linter = NULL,
    object_name_linter = NULL,
    object_length_linter = NULL,
    semicolon_linter = NULL,
@@ -14,6 +15,7 @@ exclusions: list(
   "tests/testthat/dummy_packages",
   "tests/testthat/dummy_projects",
   "tests/testthat/exclusions-test",
+  "tests/testthat/knitr_extended_formats",
   "tests/testthat/knitr_formats",
   "tests/testthat/knitr_malformed"
  )
