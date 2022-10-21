@@ -19,6 +19,7 @@ The following linters are tagged with 'style':
 \item{\code{\link{commented_code_linter}}}
 \item{\code{\link{consecutive_stopifnot_linter}}}
 \item{\code{\link{cyclocomp_linter}}}
+\item{\code{\link{double_quotes_linter}}}
 \item{\code{\link{extraction_operator_linter}}}
 \item{\code{\link{function_argument_linter}}}
 \item{\code{\link{function_left_parentheses_linter}}}

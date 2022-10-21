@@ -20,16 +20,16 @@ The following tags exist:
 \item{\link[=best_practices_linters]{best_practices} (47 linters)}
 \item{\link[=common_mistakes_linters]{common_mistakes} (7 linters)}
 \item{\link[=configurable_linters]{configurable} (30 linters)}
-\item{\link[=consistency_linters]{consistency} (18 linters)}
+\item{\link[=consistency_linters]{consistency} (19 linters)}
 \item{\link[=correctness_linters]{correctness} (7 linters)}
 \item{\link[=default_linters]{default} (25 linters)}
 \item{\link[=deprecated_linters]{deprecated} (4 linters)}
 \item{\link[=efficiency_linters]{efficiency} (21 linters)}
 \item{\link[=executing_linters]{executing} (5 linters)}
 \item{\link[=package_development_linters]{package_development} (14 linters)}
-\item{\link[=readability_linters]{readability} (47 linters)}
+\item{\link[=readability_linters]{readability} (48 linters)}
 \item{\link[=robustness_linters]{robustness} (14 linters)}
-\item{\link[=style_linters]{style} (37 linters)}
+\item{\link[=style_linters]{style} (38 linters)}
 }
 }
 \section{Linters}{
@@ -50,6 +50,7 @@ The following linters exist:
 \item{\code{\link{conjunct_test_linter}} (tags: best_practices, configurable, package_development, readability)}
 \item{\code{\link{consecutive_stopifnot_linter}} (tags: consistency, readability, style)}
 \item{\code{\link{cyclocomp_linter}} (tags: best_practices, configurable, default, readability, style)}
+\item{\code{\link{double_quotes_linter}} (tags: consistency, readability, style)}
 \item{\code{\link{duplicate_argument_linter}} (tags: common_mistakes, configurable, correctness)}
 \item{\code{\link{empty_assignment_linter}} (tags: best_practices, readability)}
 \item{\code{\link{equals_na_linter}} (tags: common_mistakes, correctness, default, robustness)}
