@@ -14,6 +14,7 @@ condition_message_linter,best_practices consistency
 conjunct_test_linter,package_development best_practices readability configurable
 consecutive_stopifnot_linter,style readability consistency
 cyclocomp_linter,style readability best_practices default configurable
+double_quotes_linter,style consistency readability
 duplicate_argument_linter,correctness common_mistakes configurable
 empty_assignment_linter,readability best_practices
 equals_na_linter,robustness correctness common_mistakes default

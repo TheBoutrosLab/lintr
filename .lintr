@@ -6,6 +6,7 @@ linters: linters_with_defaults(
    object_length_linter = NULL,
    semicolon_linter = NULL,
    single_quotes_linter = NULL,
+   double_quotes_linter(),
    backport_linter("oldrel-4", except = "R_user_dir")
  )
 exclusions: list(
