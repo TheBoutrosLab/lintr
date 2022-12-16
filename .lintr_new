@@ -21,6 +21,7 @@ linters: linters_with_defaults(
     paste_linter(),
     redundant_equals_linter(),
     redundant_ifelse_linter(),
+    single_quotes_linter = NULL,
     sprintf_linter(),
     strings_as_factors_linter(),
     unnecessary_lambda_linter(),
