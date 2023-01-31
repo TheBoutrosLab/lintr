@@ -1,7 +1,12 @@
 linters: linters_with_defaults(
    line_length_linter(120),
-   implicit_integer_linter(),
-   backport_linter("oldrel-4", except = c("R_user_dir", "str2lang", "str2expression", "deparse1"))
+   brace_linter = NULL,
+   indentation_linter = NULL,
+   object_name_linter = NULL,
+   object_length_linter = NULL,
+   semicolon_linter = NULL,
+   single_quotes_linter = NULL,
+   backport_linter("oldrel-4", except = "R_user_dir")
  )
 exclusions: list(
   "inst/doc/creating_linters.R" = 1,
