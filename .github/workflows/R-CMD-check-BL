@@ -1,5 +1,5 @@
 ---
-name: R-CMD-check
+name: R-CMD-check (uclahs-cds)
 description: 'Run R CMD check on an R package repo'
 runs:
   using: "composite"
