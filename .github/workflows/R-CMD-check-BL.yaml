@@ -1,4 +1,10 @@
 ---
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
 name: R-CMD-check (uclahs-cds)
 description: 'Run R CMD check on an R package repo'
 runs:
